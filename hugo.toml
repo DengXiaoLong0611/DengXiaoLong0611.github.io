@@ -1,0 +1,30 @@
+baseURL = 'https://dengxiaolong0611.github.io/'
+locale = 'zh-cn'
+title = '我的技术笔记'
+theme = 'PaperMod'
+
+[params]
+  defaultTheme = 'auto'
+  ShowReadingTime = true
+  ShowBreadCrumbs = true
+  ShowPostNavLinks = true
+  ShowCodeCopyButtons = true
+  ShowToc = true
+  TocOpen = false
+  ShowShareButtons = false
+  comments = false
+
+[params.search]
+  enable = true
+
+[markup.highlight]
+  style = 'github-dark'
+  lineNos = true
+  noClasses = false
+
+[markup.goldmark.renderer]
+  unsafe = true
+
+[taxonomies]
+  tag = 'tags'
+  category = 'categories'
